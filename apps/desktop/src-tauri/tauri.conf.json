@@ -1,0 +1,39 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Simple Free",
+  "version": "0.1.0",
+  "identifier": "com.code49.simplefree",
+  "build": {
+    "beforeDevCommand": "cd ../frontend && trunk serve --config Trunk.toml",
+    "devUrl": "http://127.0.0.1:1420",
+    "beforeBuildCommand": "cd ../frontend && trunk build --config Trunk.toml",
+    "frontendDist": "../../frontend/dist"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "title": "Simple Free",
+        "width": 1440,
+        "height": 960,
+        "minWidth": 960,
+        "minHeight": 680,
+        "resizable": true,
+        "fullscreen": false,
+        "center": true
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; connect-src 'self' http://127.0.0.1:8787 https://*.supabase.co; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "category": "Finance",
+    "shortDescription": "L’activité, les CRA et la facturation du freelance.",
+    "longDescription": "Simple Free transforme l’activité quotidienne en CRA, factures et suivi des paiements.",
+    "copyright": "© 2026 CODE 49 LLP"
+  }
+}
+
