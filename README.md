@@ -25,6 +25,23 @@ cd apps/desktop
 cargo tauri dev
 ```
 
+## Build Linux installers
+
+Build the AppImage and RPM together so the Rust application is compiled only once:
+
+```bash
+cd apps/desktop
+cargo tauri build --bundles appimage,rpm
+```
+
+The generated packages are written to:
+
+- `target/release/bundle/appimage/`
+- `target/release/bundle/rpm/`
+
+An AppImage is portable: make it executable, then launch it directly. On Fedora,
+install the RPM with `sudo dnf install ./path/to/package.rpm`.
+
 ## Run the API
 
 ```bash
@@ -49,4 +66,3 @@ cd ../desktop && cargo tauri build --debug --no-bundle
 Activity is the source of truth. CRA views, invoices and dashboard metrics are projections of activity and billing data. Monetary values are stored as integer cents in Rust and `numeric(14,2)` in PostgreSQL.
 
 The declarative Supabase schema lives in `supabase/schemas/01_simple_free.sql`. Every exposed table has RLS policies scoped to `auth.uid()` and indexed ownership/foreign-key columns.
-

@@ -4,11 +4,10 @@ dist = "dist"
 public_url = "/"
 
 [watch]
-ignore = ["../desktop/src-tauri", "../../target"]
+ignore = ["../desktop/src-tauri"]
 
 [serve]
 addresses = ["127.0.0.1"]
 port = 1420
 open = false
 ws_protocol = "ws"
-

@@ -4,9 +4,9 @@
   "version": "0.1.0",
   "identifier": "com.code49.simplefree",
   "build": {
-    "beforeDevCommand": "cd ../frontend && trunk serve --config Trunk.toml",
+    "beforeDevCommand": "cd ../frontend && NO_COLOR=false trunk serve --config Trunk.toml",
     "devUrl": "http://127.0.0.1:1420",
-    "beforeBuildCommand": "cd ../frontend && trunk build --config Trunk.toml",
+    "beforeBuildCommand": "cd ../frontend && NO_COLOR=false trunk build --config Trunk.toml",
     "frontendDist": "../../frontend/dist"
   },
   "app": {
@@ -36,4 +36,3 @@
     "copyright": "© 2026 CODE 49 LLP"
   }
 }
-
