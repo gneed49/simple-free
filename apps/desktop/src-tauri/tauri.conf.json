@@ -30,6 +30,13 @@
   "bundle": {
     "active": true,
     "targets": "all",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
     "category": "Finance",
     "shortDescription": "L’activité, les CRA et la facturation du freelance.",
     "longDescription": "Simple Free transforme l’activité quotidienne en CRA, factures et suivi des paiements.",
