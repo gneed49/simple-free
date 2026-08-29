@@ -18,7 +18,7 @@ anyhow = "1.0.100"
 aes-gcm = "0.11.1"
 argon2 = "0.6.0"
 axum = "0.8.9"
-base64 = "0.22.1"
+base64 = "0.23.1"
 chrono = { version = "0.4.42", features = ["serde"] }
 getrandom = "0.4.1"
 keyring = "4.1.6"
