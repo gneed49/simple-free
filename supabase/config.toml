@@ -7,6 +7,9 @@ major_version = 17
 enabled = true
 schema_paths = ["./schemas/*.sql"]
 
+[experimental.pgdelta]
+enabled = true
+
 [api]
 enabled = true
 schemas = ["public", "graphql_public"]
@@ -16,4 +19,3 @@ extra_search_path = ["public", "extensions"]
 enabled = true
 site_url = "http://127.0.0.1:1420"
 additional_redirect_urls = ["http://127.0.0.1:1420"]
-

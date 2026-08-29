@@ -2,6 +2,10 @@
 target = "index.html"
 dist = "dist"
 public_url = "/"
+pattern_preload = """
+<link rel="modulepreload" href="{base}{js}" crossorigin="{crossorigin}">
+<link rel="preload" href="{base}{wasm}" crossorigin="{crossorigin}" as="fetch" type="application/wasm">
+"""
 
 [watch]
 ignore = ["../desktop/src-tauri"]

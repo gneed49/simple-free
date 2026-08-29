@@ -2,8 +2,17 @@
 /installers/
 **/dist
 **/.trunk
+supabase/.temp/
+supabase/.branches/
+.run/
 .env
 .env.*
 !.env.example
 .DS_Store
 *.log
+*.pem
+*.key
+*.p12
+*.pfx
+*.mobileprovision
+secrets/
